@@ -1,0 +1,60 @@
+#maindiv{
+    height:100vw;
+    width:100vhw;
+    display: grid;
+    grid-template-columns: 250px 2fr;
+    background-color: rgb(6, 6, 40);
+    column-gap: 20px;
+}
+#reportsection{
+    border: 1px solid rgb(41, 41, 50) ;
+    background-color: rgba(255,255,255,0.06);
+    color: white;
+    border-radius: 20px;
+    height:200px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+#reportsection h3{
+    text-align: center;
+    margin-left: -40px;
+}
+#reportsection p{
+   margin-left: 40px;
+   opacity:.4;
+}
+#chartsection{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    border: 1px solid rgb(41, 41, 50) ;
+    background-color: rgba(255,255,255,0.06);
+    border-radius: 20px;
+    color: white;
+   margin-top: 20px;
+   margin-right: 20px;
+   padding: 10px;
+}
+.chart hr,p{
+    opacity: .5;
+}
+.box{
+    height:100px;
+    width:auto;
+    background-color: blueviolet;
+    height: 200px;
+    background-color: #1c2541; /* base dark blue */
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.06),
+        rgba(255,255,255,0.06) 10px,
+        transparent 10px,
+        transparent 20px
+    );
+    display: flex;                 /* 👈 */
+    align-items: center;           /* vertical center */
+    justify-content: center;  
+}
+.box p{
+    position: absolute;
+    left:50%;
+}
